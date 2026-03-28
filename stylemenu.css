@@ -1,0 +1,59 @@
+body{
+background: rgb(220, 228, 222);
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container{
+
+    width:350px;
+    margin: auto;
+}
+h1{
+color:rgb(252, 0, 0);
+font-size: 45px;
+margin: top 40px; ;
+}
+.card{
+
+    background: rgb(128, 224, 144);
+    padding: 25px;
+    margin-top: 20px;
+}
+ul{
+list-style: none;
+padding: 0;
+
+}
+ul li{
+
+    font-size: 22px;
+    text-align: center;
+    padding: 15px;
+}.menu-item{
+    display: flex;
+    align-items: center;
+    margin: 25px  0;
+}
+.icon{
+    font-size: 30px;
+    margin-right: 15px;
+}
+.menu-item h2{
+    margin: 0;
+    font-size: 26px;
+}.menu-item p{
+    margin: 0;
+    font-size: 16px;
+}
+a{
+    text-decoration:none;
+    color:black;
+}
+
+.menu-item a{
+    display:flex;
+    align-items:center;
+}
+
+a:hover{
+    color:blue;
+}
